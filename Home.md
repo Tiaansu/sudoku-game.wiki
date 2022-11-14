@@ -1,5 +1,5 @@
 # A simple code tutorial
-> * If you want to skip this tutorial you can grab the file [here]()
+> * If you want to skip this tutorial you can grab the file [here](https://github.com/Tiaansu/sudoku-game/releases/download/0.0.1/main.cpp)
 
 ## Includes
 ```c++
